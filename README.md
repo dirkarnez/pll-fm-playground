@@ -8,6 +8,10 @@
 - https://rx.xv2da.com/#freq=97300000,mod=wfm,sql=-150
   - no iq available
 - Can use airspy tools to dump raw iq
+- https://github.com/Brico-Hams/bricohams-sdr
+- https://www.receiverbook.de/
+- http://websdr.org/
+- https://github.com/pothosware/SoapyRemote
 ```
 * Analog 455 kHz Quadrature FM Demodulator for ngspice / libngspice
 Vif if_in 0 PWL FILE="if_input.pwl"
