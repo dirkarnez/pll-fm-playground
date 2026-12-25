@@ -8,11 +8,24 @@
   - https://airspy.com/directory/
 - https://rx.xv2da.com/#freq=97300000,mod=wfm,sql=-150
   - no iq available
+  - OpenWebRX+ message log
+    - ```
+        Author: Marat Fayzullin | OpenWebRX documentation and support
+        WebSocket opened to wss://rx.xv2da.com/ws/
+        Server acknowledged WebSocket connection, OpenWebRX+ version: v1.2.113
+        Audio stream is compressed.
+        FFT stream is compressed.
+      ```
+
 - Can use airspy tools to dump raw iq
 - https://github.com/Brico-Hams/bricohams-sdr
 - https://www.receiverbook.de/
 - http://websdr.org/
 - https://github.com/pothosware/SoapyRemote
+- 
+
+
+
 ```
 * Analog 455 kHz Quadrature FM Demodulator for ngspice / libngspice
 Vif if_in 0 PWL FILE="if_input.pwl"
